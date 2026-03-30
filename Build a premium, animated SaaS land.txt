@@ -1,0 +1,129 @@
+Build a premium, animated SaaS landing page for a product called "Meeting Insight AI".
+
+This product uses AI to convert meetings into structured insights like summaries, action items, risks, and decisions.
+
+---
+
+## Tech Stack
+React (functional components)
+Tailwind CSS
+Framer Motion (for animations)
+
+---
+
+## Hero Section
+- Headline: "Turn Your Meetings into Actionable Insights"
+- Subtext: "Automatically extract summaries, tasks, risks, and decisions using AI."
+- CTA:
+  - Get Started
+  - See How It Works
+
+Add animated UI preview:
+- Show a mock card with:
+  - Summary
+  - Action items
+  - Risk alert
+
+---
+
+## Features Section (IMPORTANT - Product Driven)
+
+Create feature cards with icons and animations:
+
+1. AI Meeting Summaries  
+   - Convert long meetings into concise summaries  
+
+2. Smart Action Item Extraction  
+   - Automatically detect tasks, owners, and deadlines  
+
+3. Risk Detection  
+   - Identify blockers and delays from conversations  
+
+4. Priority Intelligence  
+   - Highlight urgent and critical tasks  
+
+5. Ask Your Meeting (AI Chat)  
+   - Ask questions like "Who is responsible for login issue?"  
+
+6. Follow-up Tracking  
+   - Track pending, completed, and overdue tasks  
+
+Each card should animate on scroll (fade + slide up)
+
+---
+
+## How It Works Section
+
+3-step flow with visuals:
+
+1. Upload or paste meeting transcript  
+2. AI processes and understands context  
+3. Get structured insights instantly  
+
+Add connecting animation between steps
+
+---
+
+## Product Preview Section (VERY IMPORTANT)
+
+Create a UI mockup showing:
+- Summary block
+- Action items table with colored priority badges
+- Risk alert box
+- Chat input ("Ask something about this meeting...")
+
+This should visually represent the actual product
+
+---
+
+## Pricing Section
+
+3 plans:
+
+Free:
+- Limited meetings
+- Basic summaries
+
+Pro (highlighted):
+- Unlimited meetings
+- Full AI insights (tasks, risks, chat)
+
+Team:
+- Collaboration features
+- Shared dashboards
+
+Add hover animations and highlight Pro plan
+
+---
+
+## Testimonials (Optional)
+- Show 2–3 user reviews
+
+---
+
+## Footer
+- Product name
+- Links (Features, Pricing, Contact)
+- Social icons
+
+---
+
+## Animation Requirements
+Use Framer Motion:
+- Fade-in + slide-up on scroll
+- Staggered animations
+- Smooth transitions
+- Hover scale effects
+
+---
+
+## Design Style
+- Clean, minimal SaaS UI
+- Inspired by Linear, Notion, Stripe
+- Use gradients and soft shadows
+- Proper spacing and typography
+
+---
+
+## Goal
+The landing page should clearly communicate the product’s AI capabilities and visually demonstrate how it works. It should feel like a real startup website, not a generic template.
